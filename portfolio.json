@@ -1,0 +1,13 @@
+{
+  "title": "LLM Support Assistant",
+  "domain": "LLM applications / retrieval",
+  "summary": "Drafts cited support replies from a knowledge base, abstains when retrieval is weak, and routes every draft to human review. Runs offline; optional Claude provider.",
+  "highlights": [
+    "Hybrid BM25 + local ONNX embeddings, with an eval that reports where the hybrid loses to dense alone",
+    "Streamed drafts with validated, clickable citations and a human review queue feeding a quality dashboard",
+    "Abstention thresholds calibrated on a dev split and reported on held-out questions, including the generalisation gap"
+  ],
+  "stack": ["Python", "FastAPI", "fastembed (ONNX)", "SQLite", "React", "TypeScript", "Vite", "pytest", "Vitest", "Playwright", "Anthropic SDK"],
+  "image": "docs/images/draft.png",
+  "folder": "llm-support-assistant"
+}

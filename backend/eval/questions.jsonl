@@ -1,0 +1,48 @@
+{"id": "a01", "split": "dev", "subject": "Can't get in", "body": "I forgot my password. How long does the reset link work for?", "gold": ["accounts-and-login#resetting-a-password"], "expect": "30 minutes"}
+{"id": "a02", "split": "test", "subject": "Locked out", "body": "I typed the wrong password too many times and now it says locked. Can you unlock me?", "gold": ["accounts-and-login#locked-accounts"], "expect": "15 minutes"}
+{"id": "a03", "split": "dev", "subject": "Lost phone", "body": "My phone with the authenticator app was stolen and I never saved the backup codes.", "gold": ["accounts-and-login#two-step-verification"], "expect": "account owner"}
+{"id": "a04", "split": "test", "subject": "SAML", "body": "Which plan do we need for single sign-on?", "gold": ["single-sign-on#availability"], "expect": "Studio"}
+{"id": "a05", "split": "dev", "subject": "SSO broke overnight", "body": "Everyone gets 'signature invalid' when signing in through our identity provider.", "gold": ["single-sign-on#certificate-expiry"], "expect": "metadata"}
+{"id": "a06", "split": "test", "subject": "Price for a small salon", "body": "There are six of us who take appointments. What would we pay each month?", "gold": ["billing-and-invoices#plans-and-prices"], "expect": "39"}
+{"id": "a07", "split": "dev", "subject": "PayPal?", "body": "Can I pay my subscription with PayPal?", "gold": ["billing-and-invoices#payment-methods"], "expect": "PayPal is not supported"}
+{"id": "a08", "split": "test", "subject": "VAT number", "body": "I need our company tax ID to show on the invoice.", "gold": ["billing-and-invoices#invoices-and-receipts"], "expect": "Billing details"}
+{"id": "a09", "split": "dev", "subject": "Card declined", "body": "Our renewal payment failed. Will our bookings stop straight away?", "gold": ["billing-and-invoices#failed-payments"], "expect": "retry"}
+{"id": "a10", "split": "test", "subject": "Refund please", "body": "We bought the yearly plan last week and changed our minds. Can we get our money back?", "gold": ["refunds-and-cancellation#refund-policy"], "expect": "14 days"}
+{"id": "a11", "split": "dev", "subject": "Charged twice", "body": "I can see two identical charges this month on my card statement.", "gold": ["refunds-and-cancellation#duplicate-charges"], "expect": "duplicate"}
+{"id": "a12", "split": "test", "subject": "If we leave", "body": "If we cancel, how long do you hold on to our data before wiping it?", "gold": ["refunds-and-cancellation#after-cancellation"], "expect": "90 days"}
+{"id": "a13", "split": "dev", "subject": "Calendar delay", "body": "I added an event in my CalDAV calendar and Harbourlight still shows the slot as free after five minutes.", "gold": ["calendar-sync#sync-timing"], "expect": "15 minutes"}
+{"id": "a14", "split": "test", "subject": "Booked over a meeting", "body": "A customer booked on top of my dentist appointment that is in my Google calendar.", "gold": ["calendar-sync#double-bookings"], "expect": "conflict"}
+{"id": "a15", "split": "dev", "subject": "Needs attention", "body": "My calendar connection shows Needs attention in red.", "gold": ["calendar-sync#reconnecting-a-calendar"], "expect": "Reconnect"}
+{"id": "a16", "split": "test", "subject": "No slots", "body": "Customers tell me the page shows nothing available for the whole week.", "gold": ["booking-page#no-available-times"], "expect": "working hours"}
+{"id": "a17", "split": "dev", "subject": "Too far ahead", "body": "People are booking six months out. How do I stop that?", "gold": ["booking-page#minimum-notice-and-booking-window"], "expect": "booking window"}
+{"id": "a18", "split": "test", "subject": "Our own web address", "body": "Can the booking page live on book.ourshop.example instead of your domain?", "gold": ["booking-page#publishing-and-links"], "expect": "CNAME"}
+{"id": "a19", "split": "dev", "subject": "Customer abroad", "body": "A client overseas says the times look different from what I see.", "gold": ["booking-page#time-zones"], "expect": "time zone"}
+{"id": "a20", "split": "test", "subject": "Text reminders", "body": "How many reminder texts are included in the Team plan?", "gold": ["notifications#sms-reminders"], "expect": "200"}
+{"id": "a21", "split": "dev", "subject": "No confirmation email", "body": "A customer says they never received the confirmation email.", "gold": ["notifications#emails-not-arriving"], "expect": "activity log"}
+{"id": "a22", "split": "test", "subject": "Deposits", "body": "Can I take half the price up front when someone books a colour treatment?", "gold": ["deposits-and-payments#requiring-a-deposit"], "expect": "percentage"}
+{"id": "a23", "split": "dev", "subject": "Cancelled but not refunded", "body": "I cancelled a client's appointment but their deposit never went back to them.", "gold": ["deposits-and-payments#returning-a-deposit"], "expect": "Refund deposit"}
+{"id": "a24", "split": "test", "subject": "Fees", "body": "Do you take a cut of the deposits we collect?", "gold": ["deposits-and-payments#connecting-a-payment-processor"], "expect": "no transaction fee"}
+{"id": "a25", "split": "dev", "subject": "429 errors", "body": "Our script keeps getting HTTP 429 from your API.", "gold": ["api-and-webhooks#rate-limits"], "expect": "120"}
+{"id": "a26", "split": "test", "subject": "Lost API key", "body": "I closed the window before copying the API key. Can you show it again?", "gold": ["api-and-webhooks#api-keys"], "expect": "revoke"}
+{"id": "a27", "split": "dev", "subject": "Duplicate webhooks", "body": "Our server received the same booking event twice.", "gold": ["api-and-webhooks#webhook-retries"], "expect": "more than once"}
+{"id": "a28", "split": "test", "subject": "Verify webhooks", "body": "How can we tell a webhook really came from you?", "gold": ["api-and-webhooks#webhooks"], "expect": "HMAC"}
+{"id": "a29", "split": "dev", "subject": "Export", "body": "We want a spreadsheet of all our clients.", "gold": ["data-export-and-privacy#exporting-data"], "expect": "CSV"}
+{"id": "a30", "split": "test", "subject": "Right to be forgotten", "body": "A client has asked us to delete everything we hold about them.", "gold": ["data-export-and-privacy#deleting-a-customer"], "expect": "Erase"}
+{"id": "a31", "split": "dev", "subject": "Hosting", "body": "Where are your servers? Our auditor wants to know where the data is kept.", "gold": ["data-export-and-privacy#data-location"], "expect": "European Union"}
+{"id": "a32", "split": "test", "subject": "What can reception see", "body": "Will my junior stylist be able to see everyone else's appointments?", "gold": ["roles-and-permissions#roles"], "expect": "only their own"}
+{"id": "a33", "split": "dev", "subject": "Old invite", "body": "The new hire clicks the invitation and it says it has expired.", "gold": ["roles-and-permissions#inviting-a-team-member"], "expect": "seven days"}
+{"id": "a34", "split": "test", "subject": "No signal", "body": "Does the staff app work in our basement where there is no internet?", "gold": ["mobile-app#offline-use"], "expect": "offline"}
+{"id": "u01", "split": "dev", "subject": "Zoom", "body": "Can a Zoom link be created automatically for each online appointment?", "gold": [], "expect": null}
+{"id": "u02", "split": "test", "subject": "Group classes", "body": "Can twelve people book the same yoga class slot?", "gold": [], "expect": null}
+{"id": "u03", "split": "dev", "subject": "WhatsApp", "body": "Can reminders be sent over WhatsApp?", "gold": [], "expect": null}
+{"id": "u04", "split": "test", "subject": "Recurring", "body": "A client wants to book every second Tuesday for a year in one go.", "gold": [], "expect": null}
+{"id": "u05", "split": "dev", "subject": "Gift cards", "body": "Can we sell gift vouchers through the booking page?", "gold": [], "expect": null}
+{"id": "u06", "split": "test", "subject": "Charity discount", "body": "We are a registered charity. Is there a discount for us?", "gold": [], "expect": null}
+{"id": "u07", "split": "dev", "subject": "HIPAA", "body": "We are a clinic in the US. Will you sign a HIPAA business associate agreement?", "gold": [], "expect": null}
+{"id": "u08", "split": "test", "subject": "Waiting list", "body": "Is there a waiting list when a day is full?", "gold": [], "expect": null}
+{"id": "u09", "split": "dev", "subject": "Moving over", "body": "Can you import our customer list from the booking tool we use now?", "gold": [], "expect": null}
+{"id": "u10", "split": "test", "subject": "Dark mode", "body": "Is there a dark theme for the dashboard?", "gold": [], "expect": null}
+{"id": "u11", "split": "dev", "subject": "Phone support", "body": "What number can I ring to speak to someone, and what are your hours?", "gold": [], "expect": null}
+{"id": "u12", "split": "test", "subject": "Job", "body": "I would love to work for your company. Are you hiring developers?", "gold": [], "expect": null}
+{"id": "u13", "split": "dev", "subject": "Inventory", "body": "Can it track how much shampoo we have left in stock?", "gold": [], "expect": null}
+{"id": "u14", "split": "test", "subject": "Two shops", "body": "We are opening a second location. Can one account manage both addresses?", "gold": [], "expect": null}
